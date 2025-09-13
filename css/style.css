@@ -1,0 +1,59 @@
+ul {
+  list-style: none;
+}
+li {
+  border: solid 1px cadetblue;
+  padding: 4px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+li:hover {
+color: aliceblue;
+  cursor: pointer;
+}
+/* .backGround{
+
+height: 350px;
+/* background-color: aqua; */
+
+background-image: url(../IMAGES/banner.png);
+
+}
+.big{
+
+font-size: 80px;
+
+} */
+body{
+
+
+background-color: ;
+}
+.social-icon {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  background-color: #74C0FC;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  text-align: center;
+  outline: none;
+  text-decoration: none;
+}
+
+.social-icon i {
+  color: white;
+  font-size: 1.2rem;
+}
+
+.social-icon:hover {
+  background-color: #ff6347;
+  transform: scale(1.1);
+}
